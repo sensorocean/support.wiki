@@ -19,15 +19,20 @@ port:  1883 for open connection or 8883 for encrypted connection
 
 ### 4. Discover your network
 
-The SensorOcean automatically collects information about the gateway, its nodes and sensors. Go to the cloud.sensorocean.com application, and check if all elements of the network are discovered. If not, please, check if all settings are correct: credentials, gateway ID, sensorocean host and port. Then try again. 
+The SensorOcean automatically collects information about the gateway, its nodes and sensors. Go to the cloud.sensorocean.com application, and check if all elements of the network are discovered. If not, please, check if all settings are correct: credentials, gateway ID, SensorOcean host and port. Then try again. 
 
-### 5. Manage data from your sensors
 
-Use the cloud.sensorocean.com web application to manage the data from your sensors, manage the network, automate workflow and logic, implement business scenarios, and connect your sensors to third-party platforms via webhooks. 
+**That's it! You are connected!** 😄 
+
+
+### 5. Operate data from your sensors and devices
+
+Use the [cloud.sensorocean.com](https://cloud.sensorocean.com) web application to operate your sensors and devices, manage networks, automate workflow and logic, implement business scenarios, and connect your sensors to third-party platforms with webhooks. 
 
 ### 6. Share with your team
 
-Share your project with other users. On the Project page you can describe the project and create your team. There are three roles in the platform:
+Share your project with other users. On the Project page you can describe the project and create your team. There are three roles in the platform: Owner, Administrator and User. Here is the roles' permission matrix:
+
 
 | Feature | Owner | Admin | User |
 | ------- | ----- | ----- | ---- |
