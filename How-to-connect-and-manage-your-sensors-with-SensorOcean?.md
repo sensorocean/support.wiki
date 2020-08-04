@@ -1,5 +1,3 @@
-# How to connect and manage your sensors with SensorOcean?
-
 It is a very simple process! Just follow the steps bellow.
 
 ### 1. Register at cloud.sensorocean.com 
