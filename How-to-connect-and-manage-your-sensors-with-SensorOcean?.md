@@ -1,6 +1,6 @@
 It is a very simple process! Just follow the steps bellow.
 
-### 1. Register at cloud.sensorocean.com 
+### 1. Register at [cloud.sensorocean.com](https://cloud.sensorocean.com) 
 
 The platform is in the stage of final tuning. Therefore, at the moment, we grant access to the platform by request only. Please, send us a message at support@sensorocean.com with a few words about the project. We will get back to you with a **redeem code** that you can use in the registration process.
 
@@ -39,8 +39,8 @@ Share your project with other users. On the Project page you can describe the pr
 | Configuring Webhooks          | + | + |   |
 | Sensors on a Map              | + | + | + |
 | Topology of Networks          | + | + |   |
-| Project Description           | + | + | + |
-| Project Description (edit)    | + | + |   |
+| Project Wiki Page             | + | + | + |
+| Project Wiki Page (edit)      | + | + |   |
 | Project Team                  | + |   |   |
 | User Profile                  | + | + | + |
 | Billing and Security          | + |   |   |
