@@ -17,6 +17,8 @@ host:  mqtt.sensorocean.com
 port:  1883 for open connection or 8883 for encrypted connection
 ```
 
+You can find some examples of sketches for gateway [here](https://github.com/sensorocean/support/tree/master/examples/gateway).
+
 ### 4. Discover your network
 
 The SensorOcean automatically collects information about the gateway, its nodes and sensors. Go to the cloud.sensorocean.com application, and check if all elements of the network are discovered. If not, please, check if all settings are correct: credentials, gateway ID, SensorOcean host and port. Then try again. 
