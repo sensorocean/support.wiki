@@ -1,4 +1,4 @@
-The SensorOcean platform consists of a set of components at three levels: network of sensors, edge, and cloud.
+The SensorOcean platform operates IoT and software components at three levels: a network of sensors, edge, and cloud.
 
 ![SensorOcean Components](https://cloud.sensorocean.com/public/sensorocean-components.png)
 
