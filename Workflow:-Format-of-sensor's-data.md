@@ -15,12 +15,12 @@ Sensors send MQTT messages to the MQTT gateway of the platform. The Controller g
 | **latitude** | Latitude of the current position of the sensor's network |
 | **longitude** | Longitude of the current position of the sensor's network |
 | **positiontime** | UNIX timestamp in milliseconds when the current position of sensor's network was set |
-| [**context**](https://github.com/sensorocean/support/wiki/Workflow:-Format-of-sensor's-data#context-of-the-sensor) | Besides the data of the sensor itself, the Object contains a) information of the current state of all nodes and sensors in the same network at the time when the sensor reported its data, and b) the results of the workflow methods and scripts. |
+| [**context**](https://github.com/sensorocean/support/wiki/Workflow:-Format-of-sensor's-data#context-key) | Besides the data of the sensor itself, the Object contains a) information of the current state of all nodes and sensors in the same network at the time when the sensor reported its data, and b) the results of the workflow methods and scripts. |
 
 > Please, note that if your network contains too many elements, the **context** of the Object could be
 > absent. This is done to support the performance of the system.
 
-### Context of the sensor
+### Context key
 
 The **context** key of the Object contains an array of the nodes of the sensor's network. Each element of the **context.nodes** array contains the following key/value pairs:
 - **id**: the node's ID
