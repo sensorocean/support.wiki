@@ -1,28 +1,22 @@
-Sensors send MQTT messages to the MQTT gateway of the platform. The Controller gets the data and transforms it into a JSON object (Object) of the following format:
+Sensors send MQTT messages to the MQTT gateway of the platform. The Controller gets the data and transforms it into a JSON object (Object) of the following key/value pairs:
 
-### Sensor key/value pairs
 - **sensorid**: the sensor's ID
 - **sensorname**: the sensor's Name
 - **sensortype**: the sensor's type, one of the [MySensors S_* Types](https://www.mysensors.org/download/serial_api_20#presentation)
 - **timestamp**: a UNIX timestamp in milliseconds when the data from the sensor was generated
 - **payload**: a value of the data from the sensor
 - **type**: a type of the payload from the sensor (a type of variable), one of the [MySensors V_* Types](https://www.mysensors.org/download/serial_api_20#set,-req)
+- **nodeid**: the ID of the sensor's node
+- **nodename**: the Name of the sensor's node
+- **nodebatterylevel**: the level of the battery of the sensor's node, if available
+- **gatewayid**: a gateway's ID of the sensor's network
+- **latitude**: latitude of the current position of the sensor's network
+- **longitude**: longitude of the current position of the sensor's network
+- **positiontime**: a UNIX timestamp in milliseconds when the current position of sensor's network was set
 
-### The Sensor's node (Node) key/value pairs
-- **nodeid**: the ID of the Node
-- **nodename**: the Name of the Node
-- **nodebatterylevel**: the level of the battery of the Node, if available
+### Context of the sensor
 
-### The Sensor's network (Network) key/value pairs
-- **gatewayid**: a gateway's ID of Network
-- **latitude**: latitude of the current position of the Network
-- **longitude**: longitude of the current position of the Network
-- **positiontime**: a UNIX timestamp in milliseconds when the current position of Network was set
-
-### Context of the Sensor key/value pairs
-
-Besides the data of the Sensor itself, the Object contains key/value pairs of the actual current data of each node and sensor of the Network.
-So, you can refer not only to the Sensor itself but to parameters
+Besides the data of the sensor itself, the Object contains data of the actual current data of each node and sensor of the sensor's network. So, you can refer not only to the sensor itself but to parameters
 of other sensors and nodes of the same network at the time (timestamp) when the Sensor reported its data (payload):
 
 - **context.nodes**: an array of the nodes of the Network. Each element of the array contains the following key/value pairs:
