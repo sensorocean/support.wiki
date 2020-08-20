@@ -15,7 +15,7 @@ Sensors send MQTT messages to the MQTT gateway of the platform. The Controller g
 | **latitude** | Latitude of the current position of the sensor's network |
 | **longitude** | Longitude of the current position of the sensor's network |
 | **positiontime** | UNIX timestamp in milliseconds when the current position of sensor's network was set |
-| **context** | Besides the data of the sensor itself, the Object contains data of the actual current data of each node and sensor of the sensor's network. So, you can refer not only to the sensor itself but to parameters of other sensors and nodes of the same network at the time (timestamp) when the sensor reported its data (payload) |
+| [**context**](https://github.com/sensorocean/support/wiki/Workflow:-Format-of-sensor's-data#context-of-the-sensor) | Besides the data of the sensor itself, the Object contains data of the actual current data of each node and sensor of the sensor's network. So, you can refer not only to the sensor itself but to parameters of other sensors and nodes of the same network at the time (timestamp) when the sensor reported its data (payload) |
 
 > Please, note that if your network contains too many elements, the **context** of the Object could be
 > absent. This is done to support the performance of the system.
