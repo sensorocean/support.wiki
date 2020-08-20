@@ -22,18 +22,18 @@ Sensors send MQTT messages to the MQTT gateway of the platform. The Controller g
 
 ### Context key
 
-The **context** key of the Object contains an array of the nodes of the sensor's network. Each element of the **context.nodes** array contains the following key/value pairs:
+The **context** key of the Object contains an array of all nodes of the same network. Each element of the **context.nodes** array has the following structure:
 - **id**: the node's ID
 - **name**: the node's name
 - **battery_level**: the level of the battery of the node, if available
-- **sensors**: an array of the sensors of the node. Each element of the array contains the following key/value pairs:
+- **sensors**: an array of all sensors of each node with the following structure:
   - **id**: the sensor's ID
   - **name**: the sensor's name
   - **value**: the sensor's value
   - **timestamp**: UNIX timestamp in milliseconds when the sensor's value was set
   - **type**: the sensor's type, one of the [MySensors S_* Types](https://www.mysensors.org/download/serial_api_20#presentation)
   - **uploaded**: UNIX timestamp in milliseconds when the sensor's value was uploaded to the server
-  - **history**: an array of the last five sensor's values in backward order (i.e. indexes from 0 to 4, where 0 means the latest). Each element of the array contains the following key/value pairs:
+  - **history**: an array of the last five sensor's values in backward order (i.e. indexes from 0 to 4, where 0 means the latest):
     - **value**: the sensor's value
     - **timestamp**: UNIX timestamp in milliseconds when the sensor's value was set 
 
