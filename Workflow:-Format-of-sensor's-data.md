@@ -17,9 +17,9 @@ Sensors send MQTT messages to the MQTT gateway of the platform. The Controller g
 ### Context of the sensor
 
 Besides the data of the sensor itself, the Object contains data of the actual current data of each node and sensor of the sensor's network. So, you can refer not only to the sensor itself but to parameters
-of other sensors and nodes of the same network at the time (timestamp) when the Sensor reported its data (payload):
+of other sensors and nodes of the same network at the time (timestamp) when the sensor reported its data (payload):
 
-- **context.nodes**: an array of the nodes of the Network. Each element of the array contains the following key/value pairs:
+- **context.nodes**: an array of the nodes of the sensor's network. Each element of the array contains the following key/value pairs:
   - **id**: the node's ID
   - **name**: the node's name
   - **battery_level**: the level of the battery of the node, if available
