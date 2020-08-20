@@ -5,5 +5,9 @@
 
 [Platform Components (Architecture)](https://github.com/sensorocean/support/wiki/Platform-Components-(Architecture))
 
+[Workflow: How it works?](https://github.com/sensorocean/support/wiki/Workflow:-How-it-works%3F)
 
+[Workflow: Methods](https://github.com/sensorocean/support/wiki/Workflow:-Methods)
+
+[Workflow: Format of sensor's data](https://github.com/sensorocean/support/wiki/Workflow:-Format-of-sensor's-data)
 
