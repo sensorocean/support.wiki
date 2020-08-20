@@ -58,7 +58,7 @@ The **context** key of the Object contains an array of the nodes of the sensor's
     "nodes": [
       {
         "id": 0,
-        "name": "",
+        "name": "Gateway Node",
         "battery_level": "",
         "sensors": []
       },
@@ -86,22 +86,22 @@ The **context** key of the Object contains an array of the nodes of the sensor's
       },
       {
         "id": 2,
-        "name": "",
+        "name": "Temp and Hum Node",
         "battery_level": "",
         "sensors": [
           {
             "id": 0,
-            "name": "Temperature",
+            "name": "Temperature C",
             "timestamp": 1588778633072,
             "type": 6,
             "uploaded": 1588778633078,
-            "value": 23,
+            "value": 24,
             "history": [
-              { "timestamp": 1588778612885, "value": 23 },
+              { "timestamp": 1588778612885, "value": 24 },
               { "timestamp": 1588778594029, "value": 23 },
               { "timestamp": 1588778572563, "value": 23 },
-              { "timestamp": 1588778552454, "value": 22.5 },
-              { "timestamp": 1588778532282, "value": 22.5 }
+              { "timestamp": 1588778552454, "value": 23 },
+              { "timestamp": 1588778532282, "value": 22 }
             ]
           },
           {
@@ -116,7 +116,7 @@ The **context** key of the Object contains an array of the nodes of the sensor's
               { "timestamp": 1588778594150, "value": 45.0 },
               { "timestamp": 1588778572700, "value": 44.0 },
               { "timestamp": 1588778552613, "value": 44.0 },
-              { "timestamp": 1588778532427, "value": 43.0 }
+              { "timestamp": 1588778532427, "value": 44.0 }
             ]
           }
         ]
