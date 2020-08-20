@@ -7,5 +7,5 @@ It is simple. A workflow is a sequence of steps (processes) that starts from the
 
 The JSON object is available for reference at each step of the workflow. 
 
-At each process you can call a method with JSON parameters 
+At each process you can call a [method with JSON parameters](https://github.com/sensorocean/support/wiki/Workflow-methods) 
 to perform certain actions or run a script (JavaScript) to make calculations and update the JSON object for next steps.
