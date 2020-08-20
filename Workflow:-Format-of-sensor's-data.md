@@ -1,18 +1,20 @@
 Sensors send MQTT messages to the MQTT gateway of the platform. The Controller gets the data and transforms it into a JSON object (**Object**) of the following key/value pairs:
 
-- **sensorid**: the sensor's ID
-- **sensorname**: the sensor's Name
-- **sensortype**: the sensor's type, one of the [MySensors S_* Types](https://www.mysensors.org/download/serial_api_20#presentation)
-- **timestamp**: a UNIX timestamp in milliseconds when the data from the sensor was generated
-- **payload**: a value of the data from the sensor
-- **type**: a type of the payload from the sensor (a type of variable), one of the [MySensors V_* Types](https://www.mysensors.org/download/serial_api_20#set,-req)
-- **nodeid**: the ID of the sensor's node
-- **nodename**: the Name of the sensor's node
-- **nodebatterylevel**: the level of the battery of the sensor's node, if available
-- **gatewayid**: a gateway's ID of the sensor's network
-- **latitude**: latitude of the current position of the sensor's network
-- **longitude**: longitude of the current position of the sensor's network
-- **positiontime**: a UNIX timestamp in milliseconds when the current position of sensor's network was set
+| Key | Description |
+| --- | ----------- |
+| **sensorid** | The sensor's ID |
+| **sensorname** | The sensor's name |
+| **sensortype** | The sensor's type, one of the [MySensors S_* Types](https://www.mysensors.org/download/serial_api_20#presentation) |
+| **timestamp** | UNIX timestamp in milliseconds when the data from the sensor was generated |
+| **payload** | Value of the data from the sensor |
+| **type** | Type of the payload from the sensor (a type of variable), one of the [MySensors V_* Types](https://www.mysensors.org/download/serial_api_20#set,-req) |
+| **nodeid** | The ID of the sensor's node |
+| **nodename** | The name of the sensor's node |
+| **nodebatterylevel** | The level of the battery of the sensor's node, if available |
+| **gatewayid** | Gateway's ID of the sensor's network |
+| **latitude** | Latitude of the current position of the sensor's network |
+| **longitude** | Longitude of the current position of the sensor's network |
+| **positiontime** | UNIX timestamp in milliseconds when the current position of sensor's network was set |
 
 ### Context of the sensor
 
