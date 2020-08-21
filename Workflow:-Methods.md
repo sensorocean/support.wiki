@@ -100,8 +100,8 @@ Using curly brackets {} you can refer to the JSON object attributes in the JSON 
 
 ```
 {
-  "nodeid": {nodeid},
-  "sensorid": 1,
+  "nodeid": 1,
+  "sensorid": "{sensorid}",
   "v_type": "V_TEXT",
   "payload": "{context.truck_location}"
 }
