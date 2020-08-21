@@ -59,7 +59,7 @@ Call a webhook (REST API) of a third-party application/platform. The _url_ and t
 
 - _headers_: JSON object of the webhook's headers (tokens, credentials, etc)
 - _data_: JSON object of the webhook's data (data to transfer)
-- _response_key_: name of the key with **response object**, shall be added as a child element to the context key of the JSON object, so you can use it in the next steps of the workflow. If not set the default name _"use_call_webhook_response"_ shall be used. The **response object** contains two keys: 
+- _response_key_: name of the key with **response object**, shall be added as a child element to the context key of the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format), so you can use it in the next steps of the workflow. If not set the default name _"use_call_webhook_response"_ shall be used. The **response object** contains two keys: 
   - status_code: the status code of the response (i.e. 200, 404, 500, etc) 
   - response: the response from the webhook/API itself.
 
@@ -76,9 +76,9 @@ You can [use variables](#using-variables) for the _url, headers, data_ parameter
 
 ### use_script	
 
-Run a script (JavaScript). The _obj_ parameter of the _main_ function is the JSON object with the data from the sensor and its context. 
+Run a script (JavaScript). The _obj_ parameter of the _main_ function is the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) with the data from the sensor and its context. 
 
-The _main_ functions must return a JSON object (_result_) that shall be added to the context of the JSON object to be used in the next steps of the workflow.
+The _main_ function must return a JSON object (_result_) that shall be added to the context key of the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) to be used in the next steps of the workflow.
 
 > Due to performance reasons, the scripts have limitations in time and memory usage, so keep them simple.
 
