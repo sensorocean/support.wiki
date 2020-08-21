@@ -9,5 +9,5 @@
 
 [Workflow: Methods](https://github.com/sensorocean/support/wiki/Workflow:-Methods)
 
-[Workflow: Format of sensor's data](https://github.com/sensorocean/support/wiki/Workflow:-Format-of-sensor's-data)
+[Workflow: Sensor's data format](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format)
 
