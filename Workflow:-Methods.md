@@ -115,3 +115,12 @@ Using curly brackets {} you can refer to the JSON object attributes in the JSON 
   "payload": "{context.truck_location}"
 }
 ```
+
+```json
+{ 
+  "to": "test@example.com", 
+  "subject": "Hello {context.subject_text}", 
+  "message": "The temperature is {payload} °C", 
+  "context": "one"
+}
+```
