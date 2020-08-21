@@ -1,6 +1,7 @@
 At each process of the workflow, you can specify: 
 - a **method** and its parameters (JSON) to run at this step of the workflow or 
-- a **script** (JavaScript) to implement business logic.
+  - [use_set_sensor](#method-use_set_sensor)
+- a [**script**](#use_script) (JavaScript) to implement business logic.
 
 
 
