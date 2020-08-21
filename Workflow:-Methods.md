@@ -2,7 +2,7 @@ At each process of the workflow, you can specify:
 - a **method** and its parameters (JSON) to run at this step of the workflow or 
 - a **script** (JavaScript) to implement business logic.
 
-### use_set_sensor	
+### Method: use_set_sensor	
 
 Set new value (_payload, v_type_) of the sensor (_sensorid, nodeid_). Set the _force_ parameter to 1 if you need to set the new value even if the sensor's current value already equals the _payload_. 
 
@@ -16,7 +16,7 @@ Set new value (_payload, v_type_) of the sensor (_sensorid, nodeid_). Set the _f
 }
 ```
 
-### use_send_email	
+### Method: use_send_email	
 
 Send Email Message (_subject, message_) to an email address (_to_). The _context_ parameter is optional, could be one of the following:
 
@@ -34,5 +34,18 @@ The _interval_ parameter is optional, sets interval in seconds between emails fr
   "message": "", 
   "context": "none|one|all", 
   "interval": 600 
+}
+```
+
+### Method: use_set_network_position	
+
+Each network has GPS coordinates (_longitude, latitude_), so we assume all sensors of the network have the same position. You can define a new GPS position of the network with this method.
+
+> If you have a GPS sensor in the network you can receive its coordinates, parse them with a script, and then call this method to set a new GPS position of the network.
+ 
+```
+{ 
+  "longitude": 0.0, 
+  "latitude": 0.0 
 }
 ```
