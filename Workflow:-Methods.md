@@ -105,7 +105,7 @@ function main(obj) {
 
 ### Using variables
 
-Using curly brackets {} you can refer to the JSON object attributes in the JSON parameters of the methods, like in the following examples:
+Using curly brackets {} you can refer to the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) attributes in the JSON parameters of the methods, like in the following examples:
 
 ```json
 {
