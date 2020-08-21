@@ -41,7 +41,7 @@ In addition to the **nodes** array, the **context** key contains key/value pairs
 
 ### JSON Object Example
 
-```
+```json
 {
   "sensorid": 1,
   "sensorname": "Soil Moisture 01 (%)",
