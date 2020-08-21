@@ -15,6 +15,7 @@ Set new value (_payload, v_type_) of the sensor (_sensorid, nodeid_). Set the _f
   "force": 0 
 }
 ```
+You can [use variables](#using-variables) for the ... parameters.
 
 ### Method: use_send_email	
 
@@ -87,5 +88,18 @@ function main(obj) {
   result["my_new_key_to_be_used_in_the_next_step"] = "";
 
   return result; 
+}
+```
+
+### Using variables
+
+Using curly brackets {} you can refer to the JSON object attributes in the JSON parameters of the methods, like this:
+
+```
+{
+  "nodeid": {nodeid},
+  "sensorid": 1,
+  "v_type": "V_TEXT",
+  "payload": "{context.truck_location}"
 }
 ```
