@@ -10,7 +10,7 @@ At each process of the workflow, you can specify:
 
 Set new value (_payload, v_type_) of the sensor (_sensorid, nodeid_). Set the _force_ parameter to 1 if you need to set the new value even if the sensor's current value already equals the _payload_. 
 
-```javascript
+```json
 { 
   "nodeid": 0, 
   "sensorid": 0, 
@@ -32,7 +32,7 @@ Send Email Message (_subject, message_) to an email address (_to_). The _context
 The _interval_ parameter is optional, sets interval in seconds between emails from the same network, i.e. any email message of the network's workflow shall be sent not more often than the _interval_ seconds. 
 **To avoid spamming the minimal and default interval is 600 (10 minutes).**
 
-```
+```json
 { 
   "to": "", 
   "subject": "", 
@@ -49,7 +49,7 @@ Each network has GPS coordinates (_longitude, latitude_), so we assume all senso
 
 > If you have a GPS sensor in the network you can receive its coordinates, parse them with a script, and then call this method to set a new GPS position of the network.
  
-```
+```json
 { 
   "longitude": 0.0, 
   "latitude": 0.0 
@@ -67,7 +67,7 @@ Call a webhook (REST API) of a third-party application/platform. The _url_ and t
   - status_code: the status code of the response (i.e. 200, 404, 500, etc) 
   - response: the response from the webhook/API itself.
 
-```
+```json
 { 
   "url": "", 
   "method": "GET|POST|PUT|PATCH|DELETE", 
@@ -88,7 +88,7 @@ The _obj_ parameter of the _main_ function is the [JSON object](https://github.c
  
 > Due to performance reasons, the scripts have limitations in time and memory usage, so keep them simple.
 
-```
+```javascript
 function main(obj) { 
   var result = {}; 
   // Your code here 
@@ -107,7 +107,7 @@ function main(obj) {
 
 Using curly brackets {} you can refer to the JSON object attributes in the JSON parameters of the methods, like this:
 
-```
+```json
 {
   "nodeid": 1,
   "sensorid": "{sensorid}",
