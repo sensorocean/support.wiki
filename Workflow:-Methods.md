@@ -105,7 +105,7 @@ function main(obj) {
 
 ### Using variables
 
-Using curly brackets {} you can refer to the JSON object attributes in the JSON parameters of the methods, like this:
+Using curly brackets {} you can refer to the JSON object attributes in the JSON parameters of the methods, like the following examples:
 
 ```json
 {
@@ -122,5 +122,15 @@ Using curly brackets {} you can refer to the JSON object attributes in the JSON 
   "subject": "Hello {context.subject_text}", 
   "message": "The temperature is {payload} °C", 
   "context": "one"
+}
+```
+
+```json
+{
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lon={context.lon}&lat={context.lat}&zoom=18&addressdetails=18",
+  "method": "GET",
+  "headers": {},
+  "data": {},
+  "response_key": "osm"
 }
 ```
