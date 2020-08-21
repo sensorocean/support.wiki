@@ -83,6 +83,9 @@ function main(obj) {
   var result = {}; 
   // Your code here 
   
+  // Update the context
+  result["my_new_key_to_be_used_in_the_next_step"] = "";
+
   return result; 
 }
 ```
