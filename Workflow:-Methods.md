@@ -82,8 +82,8 @@ You can [use variables](#using-variables) for the _url, headers, data_ parameter
 
 Run a script (JavaScript). The _obj_ parameter of the _main_ function is the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) with the data from the sensor and its context. 
 
-The _main_ function must return a JSON object (_result_) that shall be added to the context key of the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) to be used in the next steps of the workflow.
-
+You can have several functions in the script but there must be one function with the name "_main_". The _main_ function must return a JSON object (_result_) that shall be added to the context key of the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) to be used in the next steps of the workflow.
+ 
 > Due to performance reasons, the scripts have limitations in time and memory usage, so keep them simple.
 
 ```
