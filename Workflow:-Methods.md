@@ -49,3 +49,23 @@ Each network has GPS coordinates (_longitude, latitude_), so we assume all senso
   "latitude": 0.0 
 }
 ```
+
+### Method: use_call_webhook	
+
+Call a webhook (REST API) of a third-party application/platform. The _url_ and the _method_ (GET, POST, PUT, PATCH, DELETE) parameters are mandatory, all other parameters are optional:
+
+- _headers_: json object of the webhook's headers (tokens, credentials, etc)
+- _data_: json object of the webhook's data (data to transfer)
+- _response_key_: name of the key with **response object**, shall be added as a child element to the context key of the JSON object, so you can use it in the next steps of the workflow. If not set the default name _"use_call_webhook_response"_ shall be used. The **response object** contains two keys: 
+  - status_code: the status code of the response (i.e. 200, 404, 500, etc) 
+  - response: the response from the webhook/api itself.
+
+```
+{ 
+  "url": "", 
+  "method": "GET|POST|PUT|PATCH|DELETE", 
+  "headers": {}, 
+  "data": {}, 
+  "response_key": "" 
+}
+```
