@@ -91,8 +91,11 @@ function main(obj) {
   var result = {}; 
   // Your code here 
   
-  // Update the context key with a new key to be used in the next step of the workflow
-  result["my_new_key_to_the_context"] = "";
+  // Update the context with a result, 
+  // new key/value pairs to be used in the next steps of the workflow,
+  // shall be added as child elements to the context key.
+  result["my_new_key_1_to_the_context"] = "";   
+  result["my_new_key_2_to_the_context"] = {};   
 
   return result; 
 }
