@@ -15,7 +15,7 @@ Set new value (_payload, v_type_) of the sensor (_sensorid, nodeid_). Set the _f
   "force": 0 
 }
 ```
-You can [use variables](#using-variables) for the ... parameters.
+You can [use variables](#using-variables) for the _nodeid, sensorid, payload_ parameters.
 
 ### Method: use_send_email	
 
@@ -37,6 +37,7 @@ The _interval_ parameter is optional, sets interval in seconds between emails fr
   "interval": 600 
 }
 ```
+You can [use variables](#using-variables) for the _subject, message_ parameters.
 
 ### Method: use_set_network_position	
 
@@ -50,6 +51,7 @@ Each network has GPS coordinates (_longitude, latitude_), so we assume all senso
   "latitude": 0.0 
 }
 ```
+You can [use variables](#using-variables) for the parameters.
 
 ### Method: use_call_webhook	
 
@@ -70,6 +72,7 @@ Call a webhook (REST API) of a third-party application/platform. The _url_ and t
   "response_key": "" 
 }
 ```
+You can [use variables](#using-variables) for the _url, headers, data_ parameters.
 
 ### use_script	
 
