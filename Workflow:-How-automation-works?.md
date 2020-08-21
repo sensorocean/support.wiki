@@ -12,4 +12,4 @@ to perform certain actions or run a script (JavaScript) to make calculations and
 
 When the workflow is set, please ensure it is valid, i.e. all processes are in green color, save it, and check for a confirmation from the controller in the log on the _Controller_ tab of the network's settings interface. 
 
-The log on the _Controller_ tab reflects the state of the network as well as the results of the automation (the workflow methods).
+The log on the _Controller_ tab reflects the state of the network as well as the results of the automation ([the workflow methods](https://github.com/sensorocean/support/wiki/Workflow:-Methods)).
