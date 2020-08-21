@@ -10,7 +10,7 @@ At each process of the workflow, you can specify:
 
 Set new value (_payload, v_type_) of the sensor (_sensorid, nodeid_). Set the _force_ parameter to 1 if you need to set the new value even if the sensor's current value already equals the _payload_. 
 
-```
+```javascript
 { 
   "nodeid": 0, 
   "sensorid": 0, 
