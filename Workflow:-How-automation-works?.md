@@ -3,7 +3,8 @@ it comes as a [JSON object](https://github.com/sensorocean/support/wiki/Workflow
 
 You can specify such a scenario on the _Workflow_ tab of the network's settings. 
 
-It is simple. A workflow is a sequence of steps (processes) that starts from the initial point (input) and ends on the final one (end). Each process must continue to other processes based on conditions. 
+It is simple. A workflow is a sequence of steps (processes) that is triggered by an event of receiving data from a sensor, 
+starts from the initial point (input), and ends on the final one (end). Each process must continue to other processes based on conditions. 
 
 The [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) is available for reference at each step of the workflow. 
 
