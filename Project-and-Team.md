@@ -1,4 +1,6 @@
-Share your IoT project with other users. On the _Project_ page, you can describe the project on the Wiki page (use [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) without Inline HTML), create the project's team, define the roles of the team's members, and specify their access to networks. 
+Share your IoT project with other users. 
+
+On the _Project_ page, you can describe the project on the Wiki page (use [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) without Inline HTML), create the project's team, define the roles of the team's members, and specify their access to networks. 
 
 There are three roles of the users in the platform: _Owner_, _Administrator_, and _User_. Here is the roles' permission matrix:
 
