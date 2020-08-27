@@ -9,7 +9,7 @@ starts from the initial point (_input_), and ends on the final one (_end_).
 Each process must continue to other processes based on specified conditions. The data from the sensor and context ([JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format)) is available for reference at each step of the workflow. 
 
 At each process, you define a [method with JSON parameters](https://github.com/sensorocean/support/wiki/Workflow:-Methods) 
-to perform certain actions or run a script (JavaScript) to make calculations and update the context of the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) for the next steps of the workflow.
+to perform certain actions or run a [script (JavaScript)](https://github.com/sensorocean/support/wiki/Workflow:-Methods#use_script) to make calculations and update the context of the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format) for the next steps of the workflow.
 
 When the workflow is set, please ensure it is valid, i.e. all processes are in green color, save it, and check for a confirmation from the controller in the log on the _Controller_ tab of the network's settings interface. 
 
