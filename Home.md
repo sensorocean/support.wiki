@@ -12,4 +12,4 @@
 
 [Project and Team](https://github.com/sensorocean/support/wiki/Project-and-Team)
 
-[Integration (webhooks)](<https://github.com/sensorocean/support/wiki/Integration-(webhooks)>)
+[Integration (Webhooks)](<https://github.com/sensorocean/support/wiki/Integration-(Webhooks)>)
