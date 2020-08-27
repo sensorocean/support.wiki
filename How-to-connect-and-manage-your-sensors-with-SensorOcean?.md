@@ -30,27 +30,3 @@ The SensorOcean automatically collects information about the gateway, its nodes 
 ### 5. Operate data from your sensors and devices
 
 Use the [cloud.sensorocean.com](https://cloud.sensorocean.com) web application to operate your sensors and devices, manage networks, automate workflow and logic, implement business scenarios, and connect your sensors to third-party platforms with webhooks. 
-
-### 6. Share with your team
-
-Share your project with other users. On the Project page you can describe the project and create your team. There are three roles in the platform: Owner, Administrator and User. Here is the roles' permission matrix:
-
-
-| Feature | Owner | Admin | User |
-| ------- | ----- | ----- | ---- |
-| Sensors Dashboard             | + | + | + |
-| Statistics Dashboard          | + |   |   |
-| Managing Networks             | + | + |   |
-| Configuring Sensors           | + | + |   |
-| Configuring Workflow          | + | + |   |
-| Configuring Webhooks          | + | + |   |
-| Sensors on a Map              | + | + | + |
-| Topology of Networks          | + | + |   |
-| Project Wiki Page             | + | + | + |
-| Project Wiki Page (edit)      | + | + |   |
-| Project Team                  | + |   |   |
-| User Profile                  | + | + | + |
-| Billing and Security          | + |   |   |
-
-
-
