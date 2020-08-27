@@ -1,10 +1,10 @@
 At each process of the workflow, you can specify: 
-- a method and its parameters (JSON) to run at this step of the workflow or 
+- a method and its parameters (JSON) to run at this step of the workflow 
   - [use_set_sensor](#method-use_set_sensor)
   - [use_send_email](#method-use_send_email)
   - [use_set_network_position](#method-use_set_network_position)
   - [use_call_webhook](#method-use_call_webhook)
-- a [script](#use_script) (JavaScript) to implement business logic.
+- or a [script](#use_script) (JavaScript) to implement business logic.
 
 ### Method: use_set_sensor	
 
