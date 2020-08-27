@@ -1,9 +1,8 @@
 ### Welcome to the SensorOcean Wiki!
 
-
 [How to connect and manage your sensors with SensorOcean?](https://github.com/sensorocean/support/wiki/How-to-connect-and-manage-your-sensors-with-SensorOcean%3F)
 
-[Platform Components (Architecture)](https://github.com/sensorocean/support/wiki/Platform-Components-(Architecture))
+[Platform Components (Architecture)](<https://github.com/sensorocean/support/wiki/Platform-Components-(Architecture)>)
 
 [Workflow: How automation works?](https://github.com/sensorocean/support/wiki/Workflow:-How-automation-works%3F)
 
@@ -11,4 +10,6 @@
 
 [Workflow: Sensor's data format](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format)
 
-[Integration (webhooks)](https://github.com/sensorocean/support/wiki/Integration-(webhooks))
+[Project and Team](https://github.com/sensorocean/support/wiki/Project-and-Team)
+
+[Integration (webhooks)](<https://github.com/sensorocean/support/wiki/Integration-(webhooks)>)
