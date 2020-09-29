@@ -30,10 +30,6 @@ In any case, please contact us if any questions about your account and purchases
 
 The packages have other limitation besides the volume processed:
 
-* Networks of sensors
+* **Networks of sensors.** You can create new networks if their number does not exceed the networks' limit of the active package. 
 
-You can create new networks if their number does not exceed the networks' limit of the active package. 
-
-* Team size
-
-You add new members to the team if their number does not exceed the team's limit of the active package. 
+* **Team size.** You add new members to the team if their number does not exceed the team's limit of the active package. 
