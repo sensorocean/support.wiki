@@ -1,3 +1,5 @@
+### How billing works?
+
 The billing in the SensorOcean platform is based on the volume of transactions (_records_) from your sensors and devices (_sensors_). In other words, every time a sensor sends its value/data to the platform it is considered as a new record.
 
 The records permanently stay in the system, unless you request to deactivate your account. Hence, manual deleting of the data from the sensors does not influence your billing account.
