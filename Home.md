@@ -14,4 +14,4 @@
 
 [Integration (Webhooks)](<https://github.com/sensorocean/support/wiki/Integration-(Webhooks)>)
 
-[Billing](https://github.com/sensorocean/support/wiki/Billing)
+[Billing and Purchases](https://github.com/sensorocean/support/wiki/Billing-and-Purchases)
