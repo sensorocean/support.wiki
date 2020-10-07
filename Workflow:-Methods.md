@@ -30,7 +30,7 @@ Send Email Message (_subject, message_) to an email address (_to_). The _context
 - **none**: add nothing
 
 The _interval_ parameter is optional, sets interval in seconds between emails from the same network, i.e. any email message of the network's workflow shall be sent not more often than the _interval_ seconds. 
-**To avoid spamming the minimal and default interval is 600 (10 minutes).**
+**To avoid spamming the minimal and default interval is 300 (5 minutes).**
 
 ```json
 { 
@@ -38,7 +38,7 @@ The _interval_ parameter is optional, sets interval in seconds between emails fr
   "subject": "", 
   "message": "", 
   "context": "none|one|all", 
-  "interval": 600 
+  "interval": 300 
 }
 ```
 You can [use variables](#using-variables) for the _subject, message_ parameters.
