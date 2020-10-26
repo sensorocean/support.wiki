@@ -6,7 +6,7 @@ The records permanently stay in the system, unless you request to deactivate you
 
 The billing period is a calendar month. 
 
-> With the basic “Nebula” package, you can process up to ​250,000 records​ a month free of charge. For example, 10 sensors that send their data every 5 minutes generate up to 89,280 records a month.
+> With the basic “Nebula” package, you can process up to ​500,000 records​ a month free of charge. For example, 10 sensors that send their data every 5 minutes generate up to 89,280 records a month.
 
 When the volume exceeds the monthly limit the system deactivates the user's networks and stops processing the data. In case you need to continue processing extra data change the "Exceeding Monthly Limit" parameter in the Billing settings on the Account page. Please, note that processing the records from sensors over the monthly limit result in additional costs, according to the package purchased. 
 
