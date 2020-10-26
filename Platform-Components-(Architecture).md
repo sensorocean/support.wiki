@@ -8,7 +8,9 @@ A network is a set of your sensors, devices (actuators) connected to the Interne
 
 We are working on making the platform hardware agnostic, so it supports different types of sensors, formats, and protocols. At the moment, the SensorOcean Controller is fully integrated with the [MySensors](https://mysensors.org), open-source hardware and software solutions that work perfectly for IoT prototyping and DIY projects using affordable sensors and actuators based on components like **Arduino, ESP8266, Raspberry Pi, NRF24L01+** and RFM69. 
 
-With MySensors you can develop a network of various sensors and devices, connected via a radio interface to a common network. We provide a few simple [examples](https://github.com/sensorocean/support/tree/master/examples) of gateway and sensor sketches, how to connect a network gateway to the SensorOcean gateway (MQTT broker). You can find much more examples of sketches, IoT components and cases on [MySensors](https://mysensors.org). 
+With MySensors you can develop a network of various sensors and devices, connected via a radio interface to a common network. We provide a few simple [examples](https://github.com/sensorocean/support/tree/master/examples) of gateway and sensor sketches. You can find much more examples of sketches, IoT components and cases on [MySensors](https://mysensors.org). 
+
+In fact, you can add any IoT device to the SensorOcean platform, even if it does not support MySensors. Just send its data to the SensorOcean MQTT broker.
 
 ### Edge
 
