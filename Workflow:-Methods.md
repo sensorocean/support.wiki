@@ -59,10 +59,10 @@ You can [use variables](#using-variables) for the parameters.
 
 ### Method: use_call_api	
 
-Call a webhook (REST API) of a third-party application/platform. The _url_ and the _method_ (GET, POST, PUT, PATCH, DELETE) parameters are mandatory, all other parameters are optional:
+Call a REST API endpoint of a third-party application/platform. The _url_ and the _method_ (GET, POST, PUT, PATCH, DELETE) parameters are mandatory, all other parameters are optional:
 
-- _headers_: JSON object of the webhook's headers (tokens, credentials, etc)
-- _data_: JSON object of the webhook's data (data to transfer)
+- _headers_: JSON object of the API endpoint headers (tokens, credentials, etc)
+- _data_: JSON object of the API endpoint data (data to transfer)
 - _response_key_: name of the key with **response object**, shall be added as a child element to the context key of the [JSON object](https://github.com/sensorocean/support/wiki/Workflow:-Sensor's-data-format), so you can use it in the next steps of the workflow. If not set the default name _"use_call_api_response"_ shall be used. The **response object** contains two keys: 
   - status_code: the status code of the response (i.e. 200, 404, 500, etc) 
   - response: the response from the API itself.
