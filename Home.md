@@ -12,6 +12,6 @@
 
 [Project and Team](https://github.com/sensorocean/support/wiki/Project-and-Team)
 
-[Integration (Webhooks)](<https://github.com/sensorocean/support/wiki/Integration-(Webhooks)>)
+[Integration: API and Webhooks](<https://github.com/sensorocean/support/wiki/Integration:-API-and-Webhooks>)
 
 [Billing and Purchases](https://github.com/sensorocean/support/wiki/Billing-and-Purchases)
