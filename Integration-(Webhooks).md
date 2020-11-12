@@ -1,6 +1,6 @@
 The SensorOcean platform uses **webhooks** or user-defined HTTP callbacks to integrate with third-party applications and platforms.
 
-In automation scenarios (workflow), at any step, you can call a webhook or REST API endpoint of any third-party application or platform by calling the [use_call_webhook](https://github.com/sensorocean/support/wiki/Workflow:-Methods#method-use_call_webhook) method.
+In automation scenarios (workflow), at any step, you can call a REST API endpoint of any third-party application or platform by calling the [use_call_api](https://github.com/sensorocean/support/wiki/Workflow:-Methods#method-use_call_api) method.
 
 On the other hand, if you need to call a SensorOcean's method from another application, triggered by some event outside our platform, you can use the webhooks that can be configured in the _Workflow_ tab of the network's settings. You can configure webhooks for the following methods:
 
