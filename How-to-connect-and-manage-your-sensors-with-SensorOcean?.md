@@ -17,7 +17,7 @@ host:  mqtt.sensorocean.com
 port:  1883 for open connection or 8883 for encrypted connection
 ```
 
-Use the following MQTT topics to publish readings from the sensors and subscribe to inputs from the SensorOcean controller:
+Use **YOUR_GATEWAY_ID** to define the MQTT topics to publish readings from the sensors, and subscribe to inputs from the SensorOcean controller:
 
 ```
 publish:   YOUR_GATEWAY_ID-out
