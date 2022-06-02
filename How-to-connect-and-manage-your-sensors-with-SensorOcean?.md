@@ -6,7 +6,7 @@ The platform is in the stage of final tuning. Therefore, at the moment, we grant
 
 ### 2. Create a network
 
-Create a network on the Networks page, and copy the **YOUR_GATEWAY_ID** which is a UUID string, a unique identifier of your network.
+Create a network on the Networks page, and copy the **YOUR_GATEWAY_ID**. The gateway ID is a UUID string, a unique identifier of your network that looks like this _"en8af0l9-1y7f-443d-a7aa-7c7cfbb37b33"_.
 
 ### 3. Connect your gateway
 
