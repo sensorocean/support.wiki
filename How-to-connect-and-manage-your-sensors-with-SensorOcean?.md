@@ -28,7 +28,7 @@ You can find some examples of the sketches for ESP8266 gateway [here](https://gi
 
 ### 4. Discover your network
 
-The SensorOcean automatically collects information about the gateway, its nodes and sensors. Go to the cloud.sensorocean.com application, and check if all elements of the network are discovered. If not, please, check if all settings are correct: **credentials**, **YOUR_GATEWAY_ID**, SensorOcean **host** and **port**. Then try again.
+The SensorOcean automatically collects information about the gateway, its nodes and sensors. Go to the cloud.sensorocean.com application, and check if all elements of the network are discovered. If not, please, check if all settings are correct: the SensorOcean **host**, **port**, **credentials**, and **YOUR_GATEWAY_ID**. Then try again.
 
 **That's it! You are connected!** 😄
 
