@@ -1,12 +1,12 @@
 It is a very simple process! Just follow the steps bellow.
 
-### 1. Register at [cloud.sensorocean.com](https://cloud.sensorocean.com) 
+### 1. Register at [cloud.sensorocean.com](https://cloud.sensorocean.com)
 
 The platform is in the stage of final tuning. Therefore, at the moment, we grant access to the platform by request only. Please, send us a message at support@sensorocean.com with a few words about the project. We will get back to you with a **redeem code** that you can use in the registration process.
 
 ### 2. Create a network
 
-Create a network on the Networks page, and copy its **Gateway ID**. The Gateway ID is a UUID string that is used as a unique identifier of your network. 
+Create a network on the Networks page, and copy **YOUR_GATEWAY_ID**. The Gateway ID is a UUID string that is used as a unique identifier of your network.
 
 ### 3. Connect your gateway
 
@@ -17,7 +17,7 @@ host:  mqtt.sensorocean.com
 port:  1883 for open connection or 8883 for encrypted connection
 ```
 
-Use **YOUR_GATEWAY_ID** to define the MQTT topics to publish readings from the sensors, and subscribe to inputs from the SensorOcean controller:
+Use the following MQTT topics to publish readings from the sensors and subscribe to inputs from the SensorOcean controller:
 
 ```
 publish:   YOUR_GATEWAY_ID-out
@@ -28,12 +28,10 @@ You can find some examples of the sketches for ESP8266 gateway [here](https://gi
 
 ### 4. Discover your network
 
-The SensorOcean automatically collects information about the gateway, its nodes and sensors. Go to the cloud.sensorocean.com application, and check if all elements of the network are discovered. If not, please, check if all settings are correct: credentials, gateway ID, SensorOcean host and port. Then try again. 
+The SensorOcean automatically collects information about the gateway, its nodes and sensors. Go to the cloud.sensorocean.com application, and check if all elements of the network are discovered. If not, please, check if all settings are correct: credentials, gateway ID, SensorOcean host and port. Then try again.
 
-
-**That's it! You are connected!** 😄 
-
+**That's it! You are connected!** 😄
 
 ### 5. Operate data from your sensors and devices
 
-Use the [cloud.sensorocean.com](https://cloud.sensorocean.com) web application to operate your sensors and devices, manage networks, automate workflow and logic, implement business scenarios, and connect your sensors to third-party platforms with webhooks. 
+Use the [cloud.sensorocean.com](https://cloud.sensorocean.com) web application to operate your sensors and devices, manage networks, automate workflow and logic, implement business scenarios, and connect your sensors to third-party platforms with webhooks.
