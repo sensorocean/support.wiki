@@ -10,14 +10,21 @@ Create a network on the Networks page, and copy its **Gateway ID**. The Gateway 
 
 ### 3. Connect your gateway
 
-Use your SensorOcean **credentials** and the **Gateway ID** in the sketch of the network gateway (ESP8266 or other board that connects to the Internet) to connect the gateway to the SensorOcean MQTT broker:
+Use your SensorOcean **credentials** to connect the gateway to the SensorOcean MQTT broker:
 
 ```
 host:  mqtt.sensorocean.com
 port:  1883 for open connection or 8883 for encrypted connection
 ```
 
-You can find some examples of sketches for gateway [here](https://github.com/sensorocean/support/tree/master/examples/gateway).
+Use the following MQTT topics to publish readings from the sensors and subscribe to inputs from the SensorOcean controller:
+
+```
+publish: YOUR_GATEWAY_ID-out
+subscribe: YOUR_GATEWAY_ID-in
+```
+
+You can find some examples of the sketches for ESP8266 gateway [here](https://github.com/sensorocean/support/tree/master/examples/gateway).
 
 ### 4. Discover your network
 
